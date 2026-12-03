@@ -95,3 +95,7 @@ Explore durable, tenant-scoped conversation, task, and semantic memory using SQL
 ## Enterprise Hybrid RAG
 
 The knowledge lab adds overlapping chunking, tenant/group-aware retrieval filtering, lexical + embedding score fusion, and citation-grounded prompt construction. Run `pytest tests/test_knowledge.py` and `python -m examples.hybrid_rag_demo`. The included embedder is a deterministic teaching stub, not a real model. See [Enterprise Hybrid RAG Lab](docs/hybrid-rag-enterprise-lab.md).
+
+## Real-world Document Intelligence
+
+The document-ingestion lab extracts citation-locatable text from TXT, Markdown, PDF, DOCX, and XLSX files, supports a pluggable OCR adapter for scanned PDF pages, and skips unchanged sources using SHA-256 hashes. Install optional parsers with `pip install -e ".[documents]"`. Run `python -m examples.document_intelligence_demo` and `pytest tests/test_document_ingestion.py`. The included manifest is in-memory; see [Real-world Document Intelligence](docs/document-intelligence.md) for security and production limitations.
