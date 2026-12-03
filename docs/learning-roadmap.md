@@ -14,3 +14,5 @@
 Use the book's chapter sequence as the primary reading path. Chapter-specific material will be added as it is validated against the final book contents.
 
 11. Compare keyword retrieval with the semantic retrieval adapter and evaluate recall@k.
+
+12. Run the LLM-backed supervisor and specialist collaboration lab; inspect task validation and bounded context.
