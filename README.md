@@ -2,24 +2,56 @@
 
 **Author:** Satya Sekhar Das Mandal
 
-This repository accompanies the book *AI Agents: A Practical Guide for Developers*. It will contain runnable examples, reference implementations, chapter exercises, applied projects, and an enterprise capstone.
+This repository is the practical companion to the book *AI Agents: A Practical Guide for Developers*. It contains runnable examples, reference implementations, learning labs, applied projects, and an enterprise capstone.
 
 ## Learning objectives
 
 - Understand agent architecture, reasoning loops, tools, memory, planning, and orchestration.
 - Build and test bounded, reliable agents.
-- Apply retrieval, evaluation, observability, and enterprise integration patterns.
-- Implement security, privacy, and governance controls.
+- Integrate a model provider behind a provider-neutral interface.
+- Explore retrieval-augmented generation (RAG) and multi-agent workflows.
+- Apply security, privacy, governance, and evaluation practices.
+
+## Quick start
+
+Python 3.11 or newer is required.
+
+```bash
+git clone https://github.com/expertsekhar/AI-Agents.git
+cd AI-Agents
+python -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
+python -m examples.simple_agent
+pytest
+```
+
+## Learning labs
+
+| Topic | Run |
+|---|---|
+| Deterministic agent and tool call | `python -m examples.simple_agent` |
+| Retrieval baseline | `python -m examples.rag_demo` |
+| Sequential multi-agent workflow | `python -m examples.multi_agent_demo` |
+
+## Optional OpenAI integration
+
+Install with `pip install -e ".[openai]"` and set `OPENAI_API_KEY` in your local environment. Never commit credentials. See [Provider Integration](docs/provider-integration.md).
 
 ## Repository areas
 
-- `agent_core/` — reusable agent components
+- `agent_core/` — agent runtime, memory, tools, providers, retrieval, orchestration
 - `examples/` — runnable demonstrations
-- `chapters/` — chapter-wise code and exercises
-- `projects/` — applied projects
-- `capstone/` — enterprise agent project
-- `docs/` — setup, architecture, and security guides
+- `chapters/` — chapter-wise code and exercises (being aligned to the final book contents)
+- `projects/` — applied project briefs
+- `capstone/` — enterprise knowledge-and-action agent
+- `docs/` — setup, architecture, provider, RAG, multi-agent, and security guides
+- `diagrams/` — architecture diagrams
 - `tests/` — automated tests
+
+## Important scope note
+
+The included retrieval engine is a transparent keyword-based teaching baseline, not a production vector database or semantic search system. The multi-agent lab demonstrates controlled sequential orchestration using Python functions; it is not an autonomous multi-agent framework. Production deployment requires additional security, access control, monitoring, evaluation, and operational engineering.
 
 ## Author
 
