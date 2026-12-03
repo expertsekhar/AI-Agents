@@ -70,3 +70,8 @@ python -m examples.approval_and_evaluation_demo
 ```
 
 See [Human Approval, Evaluation and Observability](docs/human-approval-evaluation-observability.md). These are educational primitives; production systems still need authenticated approvers, durable audit storage, privacy controls, and operational monitoring.
+
+
+## Semantic retrieval adapter lab
+
+Run the offline vector-search example with `python -m examples.semantic_retrieval_demo`. It uses deterministic toy vectors to demonstrate the Embedder and VectorStore interfaces; it is not a learned embedding model. See [Semantic Retrieval Lab](docs/semantic-retrieval-lab.md) before connecting a real embedding provider or vector database.
