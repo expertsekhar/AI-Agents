@@ -56,3 +56,17 @@ The included retrieval engine is a transparent keyword-based teaching baseline, 
 ## Author
 
 Satya Sekhar Das Mandal
+
+## Reliability labs: approval, evaluation and observability
+
+- Human-in-the-loop approval gate for protected side-effecting tools.
+- A repeatable evaluation harness for status and answer-content regression checks.
+- Structured event tracing with an in-memory sink for local experiments.
+
+Run the combined demonstration:
+
+```bash
+python -m examples.approval_and_evaluation_demo
+```
+
+See [Human Approval, Evaluation and Observability](docs/human-approval-evaluation-observability.md). These are educational primitives; production systems still need authenticated approvers, durable audit storage, privacy controls, and operational monitoring.
