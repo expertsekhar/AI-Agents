@@ -1,0 +1,13 @@
+flowchart TD
+    U[User request] --> C[Build context]
+    C --> P[Planner proposes action]
+    P --> V{Action valid?}
+    V -- No --> E[Return safe error]
+    V -- Yes --> D{Action type}
+    D -- Final --> F[Return response]
+    D -- Tool --> A[Check allowlist and schema]
+    A --> T[Execute bounded tool]
+    T --> O[Append tool result]
+    O --> B{Step budget remains?}
+    B -- Yes --> P
+    B -- No --> L[Stop at step limit]
