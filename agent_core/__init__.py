@@ -40,3 +40,21 @@ __all__ += [
     "VectorRecord",
     "cosine_similarity",
 ]
+
+from .collaboration import (
+    CollaborationResult,
+    LLMTextSpecialist,
+    LLMSupervisorTeam,
+    SpecialistResult,
+    SpecialistTask,
+    SupervisorPlanner,
+)
+
+__all__ += [
+    "CollaborationResult",
+    "LLMTextSpecialist",
+    "LLMSupervisorTeam",
+    "SpecialistResult",
+    "SpecialistTask",
+    "SupervisorPlanner",
+]
