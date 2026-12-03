@@ -99,3 +99,7 @@ The knowledge lab adds overlapping chunking, tenant/group-aware retrieval filter
 ## Real-world Document Intelligence
 
 The document-ingestion lab extracts citation-locatable text from TXT, Markdown, PDF, DOCX, and XLSX files, supports a pluggable OCR adapter for scanned PDF pages, and skips unchanged sources using SHA-256 hashes. Install optional parsers with `pip install -e ".[documents]"`. Run `python -m examples.document_intelligence_demo` and `pytest tests/test_document_ingestion.py`. The included manifest is in-memory; see [Real-world Document Intelligence](docs/document-intelligence.md) for security and production limitations.
+
+## Real Embeddings and Persistent Vector Search
+
+Use `OpenAIEmbedder` for real model embeddings and `SQLiteVectorStore` for a persistent local vector index. Install `.[openai]`, set `OPENAI_API_KEY`, then run `python -m examples.persistent_vector_demo`. The SQLite store supports tenant/group filters, upserts, deletion, and counts; it is a single-node exact-search teaching adapter, not a distributed vector database. See [Persistent Vector Search](docs/persistent-vector-search.md).
