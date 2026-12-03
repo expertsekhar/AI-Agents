@@ -58,3 +58,12 @@ __all__ += [
     "SpecialistTask",
     "SupervisorPlanner",
 ]
+
+from .runtime import ParallelSpecialistRuntime, WorkItem, WorkResult, WorkflowResult
+
+__all__ += [
+    "ParallelSpecialistRuntime",
+    "WorkItem",
+    "WorkResult",
+    "WorkflowResult",
+]
