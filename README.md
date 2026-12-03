@@ -90,3 +90,8 @@ The repository now includes a bounded parallel specialist runtime with worker li
 ## Persistent Memory Lab
 
 Explore durable, tenant-scoped conversation, task, and semantic memory using SQLite. The lab includes session history, scoped search, TTL expiry, pruning, and deletion. Run `pytest tests/test_persistent_memory.py` and `python -m examples.persistent_memory_demo`. This is a local single-node teaching store; production PostgreSQL deployments need authenticated tenant context, row-level security, encryption, and audited retention. See [Persistent Memory Lab](docs/persistent-memory-lab.md).
+
+
+## Enterprise Hybrid RAG
+
+The knowledge lab adds overlapping chunking, tenant/group-aware retrieval filtering, lexical + embedding score fusion, and citation-grounded prompt construction. Run `pytest tests/test_knowledge.py` and `python -m examples.hybrid_rag_demo`. The included embedder is a deterministic teaching stub, not a real model. See [Enterprise Hybrid RAG Lab](docs/hybrid-rag-enterprise-lab.md).
