@@ -20,3 +20,5 @@ Use the book's chapter sequence as the primary reading path. Chapter-specific ma
 13. Explore the enterprise runtime lab: bounded parallel specialists, retries, approval checkpoints, workflow deadlines, and event tracing.
 
 14. Implement and inspect tenant-scoped persistent memory, TTL retention, scoped retrieval, and deletion using the SQLite lab; then design a PostgreSQL-backed production adapter.
+
+15. Build an access-aware hybrid RAG pipeline: chunking, lexical/vector score fusion, source citations, and tenant/group filtering.
