@@ -11,7 +11,6 @@ from typing import Sequence
 from .document_ingestion import OCRAdapter, extract_sections
 from .knowledge import KnowledgeDocument, chunk_text
 from .semantic_retrieval import Embedder, cosine_similarity
-from .retrieval import Document
 
 
 class PersistentRAGIndex:
@@ -112,6 +111,9 @@ class PersistentRAGIndex:
         vectors = self.embedder.embed([item[1] for item in chunks]) if chunks else []
         if len(vectors) != len(chunks):
             raise ValueError("Embedder must return one vector per chunk.")
+        dimensions = {len(vector) for vector in vectors}
+        if len(dimensions) > 1:
+            raise ValueError("Embedder returned inconsistent vector dimensions.")
         rows = []
         for item, vector in zip(chunks, vectors, strict=True):
             # Validate vector dimensions/finiteness via cosine against itself.
