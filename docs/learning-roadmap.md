@@ -1,0 +1,14 @@
+# Learning roadmap
+
+1. Start with the deterministic example and run the tests.
+2. Study the agent loop and action contract.
+3. Add a new typed tool to the allowlist.
+4. Experiment with bounded memory and explicit state.
+5. Introduce a model-backed planner behind the Planner protocol.
+6. Add retrieval with source attribution and document-level access control.
+7. Add evaluation datasets, traces, and regression tests.
+8. Add human approval for consequential actions.
+9. Deploy behind authenticated APIs with monitoring and cost controls.
+10. Complete the enterprise knowledge-and-action capstone.
+
+Use the book's chapter sequence as the primary reading path. Chapter-specific material will be added as it is validated against the final book contents.
