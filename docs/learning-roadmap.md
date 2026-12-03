@@ -16,3 +16,5 @@ Use the book's chapter sequence as the primary reading path. Chapter-specific ma
 11. Compare keyword retrieval with the semantic retrieval adapter and evaluate recall@k.
 
 12. Run the LLM-backed supervisor and specialist collaboration lab; inspect task validation and bounded context.
+
+13. Explore the enterprise runtime lab: bounded parallel specialists, retries, approval checkpoints, workflow deadlines, and event tracing.
