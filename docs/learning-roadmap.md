@@ -18,3 +18,5 @@ Use the book's chapter sequence as the primary reading path. Chapter-specific ma
 12. Run the LLM-backed supervisor and specialist collaboration lab; inspect task validation and bounded context.
 
 13. Explore the enterprise runtime lab: bounded parallel specialists, retries, approval checkpoints, workflow deadlines, and event tracing.
+
+14. Implement and inspect tenant-scoped persistent memory, TTL retention, scoped retrieval, and deletion using the SQLite lab; then design a PostgreSQL-backed production adapter.
