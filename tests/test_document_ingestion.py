@@ -1,5 +1,3 @@
-from pathlib import Path
-
 import pytest
 
 from agent_core.document_ingestion import DocumentIngestionIndex, extract_sections
