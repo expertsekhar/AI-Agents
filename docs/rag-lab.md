@@ -21,3 +21,8 @@ The included retriever is deliberately simple and transparent. It is a teaching 
 ## Semantic retrieval adapter
 
 The repository also includes a provider-neutral embedding and vector-store interface. Run `python -m examples.semantic_retrieval_demo` and read [Semantic Retrieval Lab](semantic-retrieval-lab.md). Its default embedder is deliberately deterministic and illustrative; connect a genuine embedding model for semantic search.
+
+
+## Enterprise hybrid RAG extension
+
+The [Enterprise Hybrid RAG Lab](hybrid-rag-enterprise-lab.md) demonstrates chunking, tenant and group authorization filters, combined lexical/embedding retrieval, and citation-grounded prompt construction. It uses toy embeddings and does not yet include production document parsers, a persistent vector database, or a real embedding API.
