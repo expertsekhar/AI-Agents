@@ -91,3 +91,19 @@ __all__ += [
     "chunk_text",
     "ingest_documents",
 ]
+
+from .document_ingestion import (
+    DocumentIngestionIndex,
+    ExtractedSection,
+    IngestionResult,
+    OCRAdapter,
+    extract_sections,
+)
+
+__all__ += [
+    "DocumentIngestionIndex",
+    "ExtractedSection",
+    "IngestionResult",
+    "OCRAdapter",
+    "extract_sections",
+]
