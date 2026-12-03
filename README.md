@@ -85,3 +85,8 @@ A bounded supervisor can now delegate a validated task sequence to registered LL
 ## Enterprise Agent Runtime
 
 The repository now includes a bounded parallel specialist runtime with worker limits, retry budgets, workflow deadlines, optional approval checkpoints, and structured event tracing. Run `pytest tests/test_runtime.py` and `python -m examples.enterprise_workflow_demo`. See [Enterprise Agent Runtime Lab](docs/enterprise-agent-runtime.md). Note: Python threads cannot be forcibly stopped; provider-level timeouts are also required.
+
+
+## Persistent Memory Lab
+
+Explore durable, tenant-scoped conversation, task, and semantic memory using SQLite. The lab includes session history, scoped search, TTL expiry, pruning, and deletion. Run `pytest tests/test_persistent_memory.py` and `python -m examples.persistent_memory_demo`. This is a local single-node teaching store; production PostgreSQL deployments need authenticated tenant context, row-level security, encryption, and audited retention. See [Persistent Memory Lab](docs/persistent-memory-lab.md).
