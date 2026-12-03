@@ -103,3 +103,8 @@ The document-ingestion lab extracts citation-locatable text from TXT, Markdown, 
 ## Real Embeddings and Persistent Vector Search
 
 Use `OpenAIEmbedder` for real model embeddings and `SQLiteVectorStore` for a persistent local vector index. Install `.[openai]`, set `OPENAI_API_KEY`, then run `python -m examples.persistent_vector_demo`. The SQLite store supports tenant/group filters, upserts, deletion, and counts; it is a single-node exact-search teaching adapter, not a distributed vector database. See [Persistent Vector Search](docs/persistent-vector-search.md).
+
+
+## Persistent Hybrid RAG Pipeline
+
+The end-to-end persistent RAG pipeline now connects document extraction, chunking, real or injected embeddings, SQLite persistence, tenant/group-filtered hybrid search, atomic source-version replacement, and retrieval-quality metrics (Recall@k, reciprocal rank, nDCG@k). Run `python -m examples.persistent_rag_demo` and `pytest tests/test_persistent_rag.py`. The offline demo uses deterministic toy vectors; use `OpenAIEmbedder` for real embeddings. SQLite exact search and token-overlap lexical scoring are teaching/single-node baselines, not a distributed vector engine or BM25. See [Persistent Hybrid RAG Pipeline](docs/persistent-hybrid-rag.md).
