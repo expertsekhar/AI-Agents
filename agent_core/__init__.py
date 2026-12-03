@@ -22,3 +22,21 @@ __all__ += [
     "InMemoryEventSink",
     "record_event",
 ]
+
+from .semantic_retrieval import (
+    FunctionEmbedder,
+    InMemoryVectorStore,
+    SemanticRetriever,
+    SemanticSearchResult,
+    VectorRecord,
+    cosine_similarity,
+)
+
+__all__ += [
+    "FunctionEmbedder",
+    "InMemoryVectorStore",
+    "SemanticRetriever",
+    "SemanticSearchResult",
+    "VectorRecord",
+    "cosine_similarity",
+]
