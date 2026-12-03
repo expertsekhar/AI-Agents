@@ -1,6 +1,7 @@
 """Persistent document-to-vector RAG pipeline with atomic source replacement."""
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sqlite3
@@ -106,7 +107,7 @@ class PersistentRAGIndex:
                 metadata=section.metadata,
             )
             for chunk_index, text in enumerate(chunk_text(doc.text, self.chunk_size, self.overlap)):
-                chunk_id = f"{content_hash[:16]}-{section_index}-{chunk_index}"
+                chunk_id = f"{hashlib.sha256(source_path.encode()).hexdigest()[:10]}-{content_hash[:16]}-{section_index}-{chunk_index}"
                 chunks.append((chunk_id, text, doc.source, chunk_index))
         vectors = self.embedder.embed([item[1] for item in chunks]) if chunks else []
         if len(vectors) != len(chunks):
