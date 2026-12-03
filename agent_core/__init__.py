@@ -67,3 +67,7 @@ __all__ += [
     "WorkResult",
     "WorkflowResult",
 ]
+
+from .persistent_memory import PersistentMemoryEntry, SQLiteMemoryStore
+
+__all__ += ["PersistentMemoryEntry", "SQLiteMemoryStore"]
