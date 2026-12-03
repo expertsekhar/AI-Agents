@@ -26,6 +26,8 @@ __all__ += [
 from .semantic_retrieval import (
     FunctionEmbedder,
     InMemoryVectorStore,
+    OpenAIEmbedder,
+    SQLiteVectorStore,
     SemanticRetriever,
     SemanticSearchResult,
     VectorRecord,
@@ -35,6 +37,8 @@ from .semantic_retrieval import (
 __all__ += [
     "FunctionEmbedder",
     "InMemoryVectorStore",
+    "OpenAIEmbedder",
+    "SQLiteVectorStore",
     "SemanticRetriever",
     "SemanticSearchResult",
     "VectorRecord",
