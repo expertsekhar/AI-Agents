@@ -160,7 +160,7 @@ class DocumentIngestionIndex:
         base_metadata = dict(metadata or {})
         documents = tuple(
             KnowledgeDocument(
-                doc_id=f"{content_hash[:16]}::{index}",
+                doc_id=f"{hashlib.sha256(source.encode()).hexdigest()[:8]}::{content_hash[:16]}::{index}",
                 text=section.text,
                 source=f"{source_path.name}#{section.locator}",
                 tenant_id=tenant_id,
