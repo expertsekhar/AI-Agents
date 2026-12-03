@@ -5,3 +5,20 @@ from .memory import ConversationMemory
 from .tools import ToolRegistry, ToolSpec
 
 __all__ = ["Agent", "AgentResult", "Message", "ConversationMemory", "ToolRegistry", "ToolSpec"]
+
+from .approval import ApprovalDecision, ApprovalRequest, ApprovalResult, ToolApprovalGate
+from .evaluation import EvaluationCase, EvaluationReport, evaluate
+from .observability import AgentEvent, InMemoryEventSink, record_event
+
+__all__ += [
+    "ApprovalDecision",
+    "ApprovalRequest",
+    "ApprovalResult",
+    "ToolApprovalGate",
+    "EvaluationCase",
+    "EvaluationReport",
+    "evaluate",
+    "AgentEvent",
+    "InMemoryEventSink",
+    "record_event",
+]
