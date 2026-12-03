@@ -24,3 +24,5 @@ Use the book's chapter sequence as the primary reading path. Chapter-specific ma
 15. Build an access-aware hybrid RAG pipeline: chunking, lexical/vector score fusion, source citations, and tenant/group filtering.
 
 16. Ingest real TXT, Markdown, PDF, DOCX, and XLSX sources; preserve page/sheet/paragraph locators, plug in OCR for scanned PDFs, and implement hash-based incremental re-indexing.
+
+17. Replace toy embeddings with a real embedding provider, persist vectors in SQLite, enforce tenant/group filters at search time, and benchmark recall, MRR, citation quality, latency, and access-control isolation.
