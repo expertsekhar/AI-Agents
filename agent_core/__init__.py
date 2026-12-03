@@ -71,3 +71,23 @@ __all__ += [
 from .persistent_memory import PersistentMemoryEntry, SQLiteMemoryStore
 
 __all__ += ["PersistentMemoryEntry", "SQLiteMemoryStore"]
+
+from .knowledge import (
+    HybridKnowledgeBase,
+    KnowledgeChunk,
+    KnowledgeDocument,
+    KnowledgeHit,
+    build_grounded_prompt,
+    chunk_text,
+    ingest_documents,
+)
+
+__all__ += [
+    "HybridKnowledgeBase",
+    "KnowledgeChunk",
+    "KnowledgeDocument",
+    "KnowledgeHit",
+    "build_grounded_prompt",
+    "chunk_text",
+    "ingest_documents",
+]
