@@ -22,3 +22,5 @@ Use the book's chapter sequence as the primary reading path. Chapter-specific ma
 14. Implement and inspect tenant-scoped persistent memory, TTL retention, scoped retrieval, and deletion using the SQLite lab; then design a PostgreSQL-backed production adapter.
 
 15. Build an access-aware hybrid RAG pipeline: chunking, lexical/vector score fusion, source citations, and tenant/group filtering.
+
+16. Ingest real TXT, Markdown, PDF, DOCX, and XLSX sources; preserve page/sheet/paragraph locators, plug in OCR for scanned PDFs, and implement hash-based incremental re-indexing.
