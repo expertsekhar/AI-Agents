@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ai-agents-practical-guide"
-version = "0.1.0"
+version = "0.2.0"
 description = "Educational reference implementation for building reliable AI agents"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -12,6 +12,7 @@ dependencies = ["pydantic>=2.6,<3"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.4"]
+openai = ["openai>=1.30"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
