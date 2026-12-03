@@ -75,3 +75,8 @@ See [Human Approval, Evaluation and Observability](docs/human-approval-evaluatio
 ## Semantic retrieval adapter lab
 
 Run the offline vector-search example with `python -m examples.semantic_retrieval_demo`. It uses deterministic toy vectors to demonstrate the Embedder and VectorStore interfaces; it is not a learned embedding model. See [Semantic Retrieval Lab](docs/semantic-retrieval-lab.md) before connecting a real embedding provider or vector database.
+
+
+## LLM-backed multi-agent collaboration
+
+A bounded supervisor can now delegate a validated task sequence to registered LLM specialists. Run offline unit tests with `pytest tests/test_collaboration.py`. To run the model-backed example, install `.[openai]`, set `OPENAI_API_KEY`, then run `python -m examples.llm_multi_agent_demo`. Model calls may incur charges. See [LLM Multi-Agent Collaboration](docs/llm-multi-agent-collaboration.md).
